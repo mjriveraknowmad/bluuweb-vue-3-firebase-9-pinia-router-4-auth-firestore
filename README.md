@@ -2,6 +2,7 @@
 
 **Créditos:** Sección 10 del Curso de Vue de Bluuweb  
 📚 [Ir al curso](https://www.udemy.com/course/curso-vue)
+📚 [Ir a pagina de bluuweb donde se muestra la info de pasos realizados](https://bluuweb.github.io/vue-udemy/26-pinia/)
 
 ## 📋 Descripción del Proyecto
 
